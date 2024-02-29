@@ -1,6 +1,18 @@
 # Asennus
 **SQL Server Express** asennus tehdään lataamalla asennusmediat osoitteesta https://www.microsoft.com/en-us/sql-server/sql-server-downloads ja valitsemalla vaihtoehdoksi SQL Server Express kohdasta Specialized Editions. 
 
-Asennushakemisto: `C:\Program Files\Microsoft SQL Server\`
+Asennushakemisto: `C:\Program Files\Microsoft SQL Server\`.
 
-Asennuskerran (instance) nimi: `SQLExpress`
+Asennuskerran (instance) nimi: `SQLExpress`, `ID SQLEXPRESS`.
+
+Tietokantapalvelimen komponentit käyttävät oletuspalvelutilejä (service account).
+
+Aakkostusasetus on `Finnish_Swedish_CI_AS`.
+
+SQL Server Administrator tunnun `sa` aktivoitu, salasana `Q2werty`.
+
+| Hakemisto | Polku | 
+| --- | --- |
+Data | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data`
+Loki | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data`
+Backup | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data`
