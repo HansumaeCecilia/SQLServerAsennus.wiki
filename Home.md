@@ -14,5 +14,5 @@ SQL Server Administrator tunnun `sa` aktivoitu, salasana `Q2werty`.
 | Hakemisto | Polku | 
 | --- | --- |
 Data | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data`
-Loki | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data`
-Backup | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data`
+Transaktioloki | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data`
+Varmuuskopiot | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Data`
